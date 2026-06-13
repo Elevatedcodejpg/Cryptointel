@@ -1,0 +1,1 @@
+console.log("Crypto Intel by Biggfloww loaded");
